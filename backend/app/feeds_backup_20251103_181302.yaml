@@ -1,0 +1,295 @@
+# Comprehensive RSS feeds for Indian government-related news
+# Coverage: 10+ regional languages (Hindi, Kannada, Tamil, Telugu, Bengali, Gujarati, Marathi, Punjabi, Malayalam, Odia, Urdu, English)
+
+feeds:
+  # === ENGLISH NEWS SOURCES ===
+  - name: Press Information Bureau (English)
+    url: https://pib.gov.in/PressReleaseSite/Rss.aspx?Lang=1
+    region: India
+    language: en
+    script: Latin
+  
+  - name: The Hindu - National
+    url: https://www.thehindu.com/news/national/feeder/default.rss
+    region: India
+    language: en
+    script: Latin
+  
+  - name: The Hindu - States
+    url: https://www.thehindu.com/news/states/feeder/default.rss
+    region: India
+    language: en
+    script: Latin
+  
+  - name: Indian Express - India
+    url: https://indianexpress.com/section/india/feed/
+    region: India
+    language: en
+    script: Latin
+  
+  - name: Deccan Herald - National
+    url: https://www.deccanherald.com/rss-feeds
+    region: Karnataka
+    language: en
+    script: Latin
+  
+  - name: Times of India - India
+    url: https://timesofindia.indiatimes.com/rssfeeds/296589292.cms
+    region: India
+    language: en
+    script: Latin
+  
+  # === HINDI (हिन्दी) NEWS SOURCES ===
+  - name: Press Information Bureau (Hindi)
+    url: https://pib.gov.in/PressReleaseSite/Rss.aspx?Lang=2
+    region: India
+    language: hi
+    script: Devanagari
+  
+  - name: Dainik Jagran
+    url: https://www.jagran.com/rss/news-national.xml
+    region: India
+    language: hi
+    script: Devanagari
+  
+  - name: Amar Ujala
+    url: https://www.amarujala.com/rss/india-news.xml
+    region: India
+    language: hi
+    script: Devanagari
+  
+  - name: Navbharat Times
+    url: https://navbharattimes.indiatimes.com/rssfeeds/2279589.cms
+    region: India
+    language: hi
+    script: Devanagari
+  
+  - name: Live Hindustan
+    url: https://www.livehindustan.com/rss/india.xml
+    region: India
+    language: hi
+    script: Devanagari
+  
+  - name: Patrika
+    url: https://www.patrika.com/rss/india-news.xml
+    region: India
+    language: hi
+    script: Devanagari
+  
+  # === KANNADA (ಕನ್ನಡ) NEWS SOURCES ===
+  - name: Vijaya Karnataka
+    url: https://www.vijaykarnataka.com/rss
+    region: Karnataka
+    language: kn
+    script: Kannada
+  
+  - name: Prajavani
+    url: https://www.prajavani.net/rss
+    region: Karnataka
+    language: kn
+    script: Kannada
+  
+  - name: Kannada Prabha
+    url: https://www.kannadaprabha.com/rss
+    region: Karnataka
+    language: kn
+    script: Kannada
+  
+  - name: Udayavani
+    url: https://www.udayavani.com/rss
+    region: Karnataka
+    language: kn
+    script: Kannada
+  
+  # === TAMIL (தமிழ்) NEWS SOURCES ===
+  - name: Dinamalar
+    url: https://www.dinamalar.com/rss/
+    region: Tamil Nadu
+    language: ta
+    script: Tamil
+  
+  - name: Dinamani
+    url: https://www.dinamani.com/rss/
+    region: Tamil Nadu
+    language: ta
+    script: Tamil
+  
+  - name: Daily Thanthi
+    url: https://www.dailythanthi.com/rss
+    region: Tamil Nadu
+    language: ta
+    script: Tamil
+  
+  - name: The Hindu Tamil
+    url: https://www.hindutamil.in/rss/
+    region: Tamil Nadu
+    language: ta
+    script: Tamil
+  
+  # === TELUGU (తెలుగు) NEWS SOURCES ===
+  - name: Eenadu
+    url: https://www.eenadu.net/rss
+    region: Telangana/Andhra Pradesh
+    language: te
+    script: Telugu
+  
+  - name: Sakshi
+    url: https://www.sakshi.com/rss
+    region: Telangana/Andhra Pradesh
+    language: te
+    script: Telugu
+  
+  - name: Andhra Jyothy
+    url: https://www.andhrajyothy.com/rss
+    region: Andhra Pradesh
+    language: te
+    script: Telugu
+  
+  - name: Vaartha
+    url: https://www.vaartha.com/rss
+    region: Telangana
+    language: te
+    script: Telugu
+  
+  # === BENGALI (বাংলা) NEWS SOURCES ===
+  - name: Anandabazar Patrika
+    url: https://www.anandabazar.com/rss.xml
+    region: West Bengal
+    language: bn
+    script: Bengali
+  
+  - name: Ei Samay
+    url: https://eisamay.indiatimes.com/rssfeeds/2285563.cms
+    region: West Bengal
+    language: bn
+    script: Bengali
+  
+  - name: Bartaman
+    url: https://www.bartamanpatrika.com/rss.xml
+    region: West Bengal
+    language: bn
+    script: Bengali
+  
+  - name: Sangbad Pratidin
+    url: https://www.sangbadpratidin.in/rss.xml
+    region: West Bengal
+    language: bn
+    script: Bengali
+  
+  # === GUJARATI (ગુજરાતી) NEWS SOURCES ===
+  - name: Gujarat Samachar
+    url: https://www.gujaratsamachar.com/rss
+    region: Gujarat
+    language: gu
+    script: Gujarati
+  
+  - name: Divya Bhaskar
+    url: https://www.divyabhaskar.co.in/rss
+    region: Gujarat
+    language: gu
+    script: Gujarati
+  
+  - name: Sandesh
+    url: https://www.sandesh.com/rss
+    region: Gujarat
+    language: gu
+    script: Gujarati
+  
+  # === MARATHI (मराठी) NEWS SOURCES ===
+  - name: Maharashtra Times
+    url: https://maharashtratimes.com/rssfeeds/296589312.cms
+    region: Maharashtra
+    language: mr
+    script: Devanagari
+  
+  - name: Loksatta
+    url: https://www.loksatta.com/rss
+    region: Maharashtra
+    language: mr
+    script: Devanagari
+  
+  - name: Sakal
+    url: https://www.esakal.com/rss
+    region: Maharashtra
+    language: mr
+    script: Devanagari
+  
+  - name: Pudhari
+    url: https://www.pudhari.news/rss
+    region: Maharashtra
+    language: mr
+    script: Devanagari
+  
+  # === PUNJABI (ਪੰਜਾਬੀ) NEWS SOURCES ===
+  - name: Jagbani
+    url: https://www.jagbani.in/rss
+    region: Punjab
+    language: pa
+    script: Gurmukhi
+  
+  - name: Ajit
+    url: https://www.ajitjalandhar.com/rss
+    region: Punjab
+    language: pa
+    script: Gurmukhi
+  
+  - name: Rozana Spokesman
+    url: https://www.rozanaspokesman.com/rss
+    region: Punjab
+    language: pa
+    script: Gurmukhi
+  
+  # === MALAYALAM (മലയാളം) NEWS SOURCES ===
+  - name: Malayala Manorama
+    url: https://www.manoramaonline.com/rss
+    region: Kerala
+    language: ml
+    script: Malayalam
+  
+  - name: Mathrubhumi
+    url: https://www.mathrubhumi.com/rss
+    region: Kerala
+    language: ml
+    script: Malayalam
+  
+  - name: Madhyamam
+    url: https://www.madhyamam.com/rss
+    region: Kerala
+    language: ml
+    script: Malayalam
+  
+  # === ODIA (ଓଡ଼ିଆ) NEWS SOURCES ===
+  - name: Samaja
+    url: https://samaja.in/rss
+    region: Odisha
+    language: or
+    script: Odia
+  
+  - name: Dharitri
+    url: https://www.dharitri.com/rss
+    region: Odisha
+    language: or
+    script: Odia
+  
+  - name: Sambad
+    url: https://sambad.in/rss
+    region: Odisha
+    language: or
+    script: Odia
+  
+  # === URDU (اردو) NEWS SOURCES ===
+  - name: Inquilab
+    url: https://www.inquilab.com/rss
+    region: India
+    language: ur
+    script: Arabic
+  
+  - name: Sahafat
+    url: https://www.sahafat.in/rss
+    region: India
+    language: ur
+    script: Arabic
+  
+  # Note: Many regional news sites may not have RSS feeds or require validation.
+  # These URLs are representative - validate and update based on actual availability.
+  # Consider adding: Assamese, Konkani, Nepali, Manipuri, Bodo, Dogri, Kashmiri, Maithili, Santali, Sindhi for comprehensive coverage.
